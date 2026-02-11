@@ -1,0 +1,26 @@
+.page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 300px;
+}
+
+.page-navigation {
+  margin-top: 60px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav-button {
+  padding: 10px 20px;
+  background-color: #111827;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.nav-button:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px);
+}

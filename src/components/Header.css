@@ -1,0 +1,25 @@
+.header {
+  background-color: #111827;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.header nav a:hover {
+  color: #60a5fa;
+}
+
+.logo {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
